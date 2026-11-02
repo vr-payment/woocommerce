@@ -3,7 +3,7 @@
  * Plugin Name: VR Payment
  * Plugin URI: https://wordpress.org/plugins/woo-vrpayment
  * Description: Process WooCommerce payments with VR Payment.
- * Version: 3.4.10
+ * Version: 3.4.11
  * Author: VR Payment GmbH
  * Author URI: https://www.vr-payment.de
  * Text Domain: woo-vrpayment
@@ -12,7 +12,7 @@
  * Requires PHP: 7.4
  * Requires Plugins: woocommerce
  * WC requires at least: 8.0.0
- * WC tested up to 11.0.1
+ * WC tested up to 11.2.1
  * License: Apache-2.0
  * License URI: http://www.apache.org/licenses/LICENSE-2.0
  *
@@ -55,7 +55,7 @@ if ( ! class_exists( 'WooCommerce_VRPayment' ) ) {
 		 *
 		 * @var string
 		 */
-		private $version = '3.4.10';
+		private $version = '3.4.11';
 
 		/**
 		 * The single instance of the class.
