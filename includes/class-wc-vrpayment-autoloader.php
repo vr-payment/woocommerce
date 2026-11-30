@@ -18,7 +18,7 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Class WC_VRPayment_Autoloader.
- * This is the autoloader for VR Payment classes.
+ * This is the autoloader for vrpayment classes.
  *
  * @class WC_VRPayment_Autoloader
  */

@@ -18,7 +18,7 @@ defined( 'ABSPATH' ) || exit;
 
 /**
  * Class WC_VRPayment_Download_Helper.
- * This class provides function to download documents from VR Payment
+ * This class provides function to download documents from vrpayment
  *
  * @class WC_VRPayment_Download_Helper
  */

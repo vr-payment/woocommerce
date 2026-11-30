@@ -20,7 +20,7 @@ use Automattic\WooCommerce\StoreApi\SessionHandler as StoreApiSessionHandler;
 
 /**
  * Class WC_VRPayment_Gateway.
- * This class implements the VR Payment gateways
+ * This class implements the vrpayment gateways
  *
  * @class WC_VRPayment_Gateway
  */

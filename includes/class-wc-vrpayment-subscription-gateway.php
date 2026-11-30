@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * This class implements the VR Payment subscription gateways
+ * This class implements the vrpayment subscription gateways
  */
 class WC_VRPayment_Subscription_Gateway {
 
@@ -138,11 +138,11 @@ class WC_VRPayment_Subscription_Gateway {
 			'post_meta' => array(
 				'_vrpayment_subscription_space_id' => array(
 					'value' => get_post_meta( $subscription->get_id(), '_vrpayment_subscription_space_id', true ),
-					'label' => 'VR Payment Space Id',
+					'label' => 'vrpayment Space Id',
 				),
 				'_vrpayment_subscription_token_id' => array(
 					'value' => get_post_meta( $subscription->get_id(), '_vrpayment_subscription_token_id', true ),
-					'label' => 'VR Payment Token Id',
+					'label' => 'vrpayment Token Id',
 				),
 			),
 		);
@@ -160,12 +160,12 @@ class WC_VRPayment_Subscription_Gateway {
 	public function validate_subscription_payment_meta( $payment_method_id, $payment_meta ) {
 		if ( $this->gateway->id === $payment_method_id ) {
 			if ( ! isset( $payment_meta['post_meta']['_vrpayment_subscription_space_id']['value'] ) || empty( $payment_meta['post_meta']['_vrpayment_subscription_space_id']['value'] ) ) {
-				throw new Exception( esc_html__( 'The VR Payment Space Id value is required.', 'woo-vrpayment' ) );
+				throw new Exception( esc_html__( 'The vrpayment Space Id value is required.', 'woo-vrpayment' ) );
 			} elseif ( get_option( WooCommerce_VRPayment::VRPAYMENT_CK_SPACE_ID ) !== $payment_meta['post_meta']['_vrpayment_subscription_space_id']['value'] ) {
-				throw new Exception( esc_html__( 'The VR Payment Space Id needs to be in the same space as configured in the main configuration.', 'woo-vrpayment' ) );
+				throw new Exception( esc_html__( 'The vrpayment Space Id needs to be in the same space as configured in the main configuration.', 'woo-vrpayment' ) );
 			}
 			if ( ! isset( $payment_meta['post_meta']['_vrpayment_subscription_token_id']['value'] ) || empty( $payment_meta['post_meta']['_vrpayment_subscription_token_id']['value'] ) ) {
-				throw new Exception( esc_html__( 'The VR Payment Token Id value is required.', 'woo-vrpayment' ) );
+				throw new Exception( esc_html__( 'The vrpayment Token Id value is required.', 'woo-vrpayment' ) );
 			}
 		}
 	}

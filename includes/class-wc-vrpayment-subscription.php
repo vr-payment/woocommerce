@@ -426,11 +426,11 @@ final class WC_VRPayment_Subscription {
 				'post_meta' => array(
 					'_vrpayment_subscription_space_id' => array(
 						'value' => $transaction->getLinkedSpaceId(),
-						'label' => 'VR Payment Space Id',
+						'label' => 'vrpayment Space Id',
 					),
 					'_vrpayment_subscription_token_id' => array(
 						'value' => $transaction->getToken()->getId(),
-						'label' => 'VR Payment Token Id',
+						'label' => 'vrpayment Token Id',
 					),
 				),
 			);

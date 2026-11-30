@@ -29,7 +29,7 @@ class WC_VRPayment_Admin_Settings_Page extends WC_Settings_Page {
 	 */
 	public function __construct() {
 		$this->id = 'vrpayment';
-		$this->label = __( 'VR Payment', 'woo-vrpayment' );
+		$this->label = __( 'vrpayment', 'woo-vrpayment' );
 
 		add_filter(
 			'woocommerce_settings_tabs_array',
@@ -55,7 +55,7 @@ class WC_VRPayment_Admin_Settings_Page extends WC_Settings_Page {
 	 * @return mixed $settings_tabs
 	 */
 	public function add_settings_tab( $settings_tabs ) {
-		$settings_tabs[ $this->id ] = 'VR Payment';
+		$settings_tabs[ $this->id ] = 'vrpayment';
 		return $settings_tabs;
 	}
 
@@ -207,7 +207,7 @@ class WC_VRPayment_Admin_Settings_Page extends WC_Settings_Page {
 		$settings = array(
 			array(
 				'links' => array(
-					'https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.11/docs/en/documentation.html' => esc_html__( 'Documentation', 'woo-vrpayment' ),
+					'https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.12/docs/en/documentation.html' => esc_html__( 'Documentation', 'woo-vrpayment' ),
 					'https://gateway.vr-payment.de/user/login' => esc_html__( 'Sign Up', 'woo-vrpayment' ),
 				),
 				'type'  => 'vrpayment_links',
@@ -358,6 +358,26 @@ class WC_VRPayment_Admin_Settings_Page extends WC_Settings_Page {
 			array(
 				'type' => 'sectionend',
 				'id' => 'integration_options',
+			),
+
+			array(
+				'title' => esc_html__( 'Privacy Options', 'woo-vrpayment' ),
+				'type' => 'title',
+				'id' => 'privacy_options',
+			),
+
+			array(
+				'title' => esc_html__( 'GDPR Mode', 'woo-vrpayment' ),
+				'desc' => esc_html__( 'When enabled: Customer data will not be shared with the vrpayment platform when fetching available payment methods. Consequently, the shop may display payment methods that the customer cannot select as they are not available for that customer in the vrpayment platform.', 'woo-vrpayment' ),
+				'id' => WooCommerce_VRPayment::VRPAYMENT_CK_GDPR_MODE,
+				'type' => 'checkbox',
+				'default' => 'no',
+				'css' => 'min-width:300px;',
+			),
+
+			array(
+				'type' => 'sectionend',
+				'id' => 'privacy_options',
 			),
 
 			array(

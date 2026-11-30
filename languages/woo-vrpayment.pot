@@ -1,7 +1,7 @@
 #, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: VR Payment\n"
+"Project-Id-Version: vrpayment\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date:2021-11-30 16:16+0100\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE"
@@ -45,8 +45,8 @@ msgid "Woocommerce %s+ is required. (You're running version %s)"
 msgstr "Woocommerce %s+ ist erforderlich. (Sie verwenden die Version %s)"
 
 #: includes/class-wc-vrpayment-migration.php:116
-msgid "Could not activate plugin VR Payment."
-msgstr "Das Plugin VR Payment konnte nicht aktiviert werden."
+msgid "Could not activate plugin vrpayment."
+msgstr "Das Plugin vrpayment konnte nicht aktiviert werden."
 
 #: includes/class-wc-vrpayment-migration.php:118
 msgid "Please check the following requirements before activating:"
@@ -157,8 +157,8 @@ msgid "vrpayment Documents"
 msgstr "vrpayment Dokumente"
 
 #: includes/admin/class-wc-vrpayment-admin-document.php:202
-msgid "Could not fetch the document from VR Payment."
-msgstr "Das Dokument von VR Payment konnte nicht abgerufen werden."
+msgid "Could not fetch the document from vrpayment."
+msgstr "Das Dokument von vrpayment konnte nicht abgerufen werden."
 
 #: includes/admin/class-wc-vrpayment-admin.php:133
 msgid "There is a completion/void in progress."
@@ -198,8 +198,8 @@ msgstr "Einstellungen"
 
 #: includes/admin/class-wc-vrpayment-admin.php:256
 #: includes/admin/class-wc-vrpayment-admin.php:267
-msgid "Send attribute to VR Payment"
-msgstr "Eigenschaft an VR Payment senden."
+msgid "Send attribute to vrpayment"
+msgstr "Eigenschaft an vrpayment senden."
 
 #: includes/admin/class-wc-vrpayment-admin-refund.php:60
 msgid "There is a refund in progress."
@@ -326,8 +326,8 @@ msgid "Transaction"
 msgstr "Transaktion"
 
 #: includes/admin/class-wc-vrpayment-admin-transaction.php:116
-msgid "View in VR Payment"
-msgstr "Ansicht in VR Payment"
+msgid "View in vrpayment"
+msgstr "Ansicht in vrpayment"
 
 #: includes/admin/class-wc-vrpayment-admin-transaction.php:162
 msgid "Authorized"
@@ -377,7 +377,7 @@ msgstr "Die Konfiguration der Zahlungsmethode konnte nicht aktualisiert werden."
 msgid ""
 "Could not install webhooks, please check if the feature is active in your "
 "space."
-msgstr "Webhooks konnten nicht installiert werden, bitte prüfen Sie, ob die Funktion in Ihrem VR Payment Space aktiv ist."
+msgstr "Webhooks konnten nicht installiert werden, bitte prüfen Sie, ob die Funktion in Ihrem vrpayment Space aktiv ist."
 
 #: includes/admin/class-wc-vrpayment-admin-settings-page.php:95
 msgid "Could not update the manual task list."
@@ -525,28 +525,28 @@ msgstr "Ansicht"
 
 #: views/admin-notices/round-subtotal-warning.php:15
 msgid ""
-"The VR Payment payment method are not available, if the taxes are rounded at "
+"The vrpayment payment method are not available, if the taxes are rounded at "
 "subtotal level. Please disable the 'Round tax at subtotal level, instead of "
-"rounding per line' in the tax settings to enable the VR Payment payment methods."
-msgstr "Die VR Payment Zahlungsmethode ist nicht verfügbar, wenn die Steuern auf Zwischensummenebene gerundet werden."
+"rounding per line' in the tax settings to enable the vrpayment payment methods."
+msgstr "Die vrpayment Zahlungsmethode ist nicht verfügbar, wenn die Steuern auf Zwischensummenebene gerundet werden."
 "Bitte deaktivieren Sie in den Steuereinstellungen die Option Steuern auf Zwischensummenebene runden, anstatt pro Zeile zu runden,"
-"um die VR Payment-Zahlungsmethoden zu aktivieren."
+"um die vrpayment-Zahlungsmethoden zu aktivieren."
 
 #: views/admin-notices/migration-failed.php:15
-msgid "There was an issue executing the migration for VR Payment."
-msgstr "Es gab ein Problem bei der Ausführung der Migration für VR Payment."
+msgid "There was an issue executing the migration for vrpayment."
+msgstr "Es gab ein Problem bei der Ausführung der Migration für vrpayment."
 
 #: views/admin-notices/plugin-deactivated.php:14
-msgid "VR Payment deactivated because it depends on WooCommerce."
-msgstr "VR Payment deaktiviert, weil es von WooCommerce abhängt."
+msgid "vrpayment deactivated because it depends on WooCommerce."
+msgstr "vrpayment deaktiviert, weil es von WooCommerce abhängt."
 
 #. Name of the plugin
-msgid "VR Payment"
-msgstr "VR Payment"
+msgid "vrpayment"
+msgstr "vrpayment"
 
 #. Description of the plugin
-msgid "Process WooCommerce payments with VR Payment."
-msgstr "Verarbeiten Sie WooCommerce-Zahlungen mit VR Payment."
+msgid "Process WooCommerce payments with vrpayment."
+msgstr "Verarbeiten Sie WooCommerce-Zahlungen mit vrpayment."
 
 #. URI of the plugin
 msgid "https://wordpress.org/plugins/woo-vrpayment"
@@ -610,8 +610,8 @@ msgid "Integration Options"
 msgstr "Integrationsmöglichkeiten"
 
 #: views/admin-notices/round-subtotal-warning.php:15
-msgid "The VR Payment payment methods are not available, if the taxes are rounded at subtotal level. Please disable the 'Round tax at subtotal level, instead of rounding per line' in the tax settings to enable the VR Payment payment methods."
-msgstr "Die VR Payment Zahlungsarten sind nicht verfügbar, wenn die Steuern auf Zwischensummenebene gerundet werden. Bitte deaktivieren Sie die Option 'Steuern auf Zwischensummenebene runden, anstatt pro Zeile zu runden' in den Steuereinstellungen, um die VR Payment Zahlungsmethoden zu aktivieren."
+msgid "The vrpayment payment methods are not available, if the taxes are rounded at subtotal level. Please disable the 'Round tax at subtotal level, instead of rounding per line' in the tax settings to enable the vrpayment payment methods."
+msgstr "Die vrpayment Zahlungsarten sind nicht verfügbar, wenn die Steuern auf Zwischensummenebene gerundet werden. Bitte deaktivieren Sie die Option 'Steuern auf Zwischensummenebene runden, anstatt pro Zeile zu runden' in den Steuereinstellungen, um die vrpayment Zahlungsmethoden zu aktivieren."
 
 #: woocommerce-vrpayment.php:296
 msgctxt "Order status"
@@ -641,10 +641,10 @@ msgstr[0] "Wartend <span class=\"count\">(%s)</span>"
 msgstr[1] "Wartende <span class=\"count\">(%s)</span>"
 
 #: woocommerce-vrpayment.php:271
-msgid "VR Payment Processing <span class=\"count\">(%s)</span>"
-msgid_plural "VR Payment Processing <span class=\"count\">(%s)</span>"
-msgstr[0] "VR Payment Verarbeitung <span class=\"count\">(%s)</span>"
-msgstr[1] "VR Payment Verarbeitungen <span class=\"count\">(%s)</span>"
+msgid "vrpayment Processing <span class=\"count\">(%s)</span>"
+msgid_plural "vrpayment Processing <span class=\"count\">(%s)</span>"
+msgstr[0] "vrpayment Verarbeitung <span class=\"count\">(%s)</span>"
+msgstr[1] "vrpayment Verarbeitungen <span class=\"count\">(%s)</span>"
 
 #: includes/class-wc-vrpayment-cron.php:31
 msgid "Every Five Minutes"
@@ -668,16 +668,16 @@ msgstr "Installieren Sie die PHP cUrl-Erweiterung oder stellen Sie sicher, dass 
 
 #: includes/admin/class-wc-vrpayment-admin.php:262
 #: includes/admin/class-wc-vrpayment-admin.php:270
-msgid "Should this product attribute be sent to VR Payment as line item attribute?"
-msgstr "Soll dieses Produktattribut als Positionsattribut an VR Payment gesendet werden?"
+msgid "Should this product attribute be sent to vrpayment as line item attribute?"
+msgstr "Soll dieses Produktattribut als Positionsattribut an vrpayment gesendet werden?"
 
 #: includes/admin/class-wc-vrpayment-admin-document.php:93
-msgid "VR Payment Documents"
-msgstr "VR Payment Documents"
+msgid "vrpayment Documents"
+msgstr "vrpayment Documents"
 
 #: includes/admin/class-wc-vrpayment-admin-transaction.php:43
-msgid "VR Payment Transaction"
-msgstr "VR Payment Transaction"
+msgid "vrpayment Transaction"
+msgstr "vrpayment Transaction"
 
 #: includes/class-wc-vrpayment-gateway.php:143
 #: includes/admin/class-wc-vrpayment-admin-notices.php:104
@@ -899,16 +899,16 @@ msgid "The token space and the configured space are not equal."
 msgstr "Der Tokenraum und der konfigurierte Raum sind nicht gleich."
 
 #: includes/class-wc-vrpayment-subscription-gateway.php:152
-msgid "The VR Payment Space Id value is required."
-msgstr "Der Wert VR Payment Space Id ist erforderlich."
+msgid "The vrpayment Space Id value is required."
+msgstr "Der Wert vrpayment Space Id ist erforderlich."
 
 #: includes/class-wc-vrpayment-subscription-gateway.php:154
-msgid "The VR Payment Space Id needs to be in the same space as configured in the main configuration."
-msgstr "Die VR Payment Space Id muss in demselben Space liegen, der in der Hauptkonfiguration konfiguriert wurde."
+msgid "The vrpayment Space Id needs to be in the same space as configured in the main configuration."
+msgstr "Die vrpayment Space Id muss in demselben Space liegen, der in der Hauptkonfiguration konfiguriert wurde."
 
 #: includes/class-wc-vrpayment-subscription-gateway.php:157
-msgid "The VR Payment Token Id value is required."
-msgstr "Der Wert VR Payment Token Id ist erforderlich."
+msgid "The vrpayment Token Id value is required."
+msgstr "Der Wert vrpayment Token Id ist erforderlich."
 
 #: includes/class-wc-vrpayment-subscription-gateway.php:232
 msgid "No Space Id is found."
@@ -959,8 +959,8 @@ msgid "Choose which WooCommerce order status should be used for each VRPayment t
 msgstr "Wählen Sie aus, welcher WooCommerce-Bestellstatus für jeden VRPayment-Transaktionsstatus verwendet werden soll."
 
 #: views/admin-notices/subscription-plugin-deactivate.php:11
-msgid "VR Payment Subscription plugin has been deactivated because subscriptions are now handled directly by the VR Payment plugin. You can safely remove the old plugin"
-msgstr "Das VR Payment Subscription-Plugin wurde deaktiviert, da Abonnements jetzt direkt vom VR Payment-Plugin verwaltet werden. Sie können das alte Plugin bedenkenlos entfernen."
+msgid "vrpayment Subscription plugin has been deactivated because subscriptions are now handled directly by the vrpayment plugin. You can safely remove the old plugin"
+msgstr "Das vrpayment Subscription-Plugin wurde deaktiviert, da Abonnements jetzt direkt vom vrpayment-Plugin verwaltet werden. Sie können das alte Plugin bedenkenlos entfernen."
 
 #: includes/class-wc-vrpayment-blocks-support.php:67
 msgid "Loading payment method..."

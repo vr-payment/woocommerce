@@ -404,7 +404,7 @@ class WC_VRPayment_Admin {
 		<tr class="form-field form-required">
 			<th scope="row" valign="top">
 				<label for="vrpayment_attribute_option_send">
-				<?php esc_html_e( 'Send attribute to VR Payment', 'woo-vrpayment' ); ?>
+				<?php esc_html_e( 'Send attribute to vrpayment', 'woo-vrpayment' ); ?>
 				</label>
 			</th>
 			<td>
@@ -416,7 +416,7 @@ class WC_VRPayment_Admin {
 					value="1"
 					<?php echo checked( $checked, true, false ); ?> >
 				<p class="description">
-					<?php esc_html_e( 'Should this product attribute be sent to VR Payment as line item attribute?', 'woo-vrpayment' ); ?>
+					<?php esc_html_e( 'Should this product attribute be sent to vrpayment as line item attribute?', 'woo-vrpayment' ); ?>
 				</p>
 			</td>
 		</tr>
@@ -432,10 +432,10 @@ class WC_VRPayment_Admin {
 				<label for="vrpayment_attribute_option_send">
 					<?php wp_nonce_field( 'vrpayment_attribute_option_send', 'vrpayment_attribute_option_send_nonce' ); ?>
 					<input name="vrpayment_attribute_option_send" id="vrpayment_attribute_option_send" type="checkbox" value="1">
-					<?php esc_html_e( 'Send attribute to VR Payment', 'woo-vrpayment' ); ?>
+					<?php esc_html_e( 'Send attribute to vrpayment', 'woo-vrpayment' ); ?>
 				</label>
 				<p class="description">
-					<?php esc_html_e( 'Should this product attribute be sent to VR Payment as line item attribute?', 'woo-vrpayment' ); ?>
+					<?php esc_html_e( 'Should this product attribute be sent to vrpayment as line item attribute?', 'woo-vrpayment' ); ?>
 				</p>
 			</div>
 		<?php

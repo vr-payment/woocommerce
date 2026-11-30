@@ -20,7 +20,7 @@ if ( class_exists( 'WP_CLI' ) && ! class_exists( 'WC_VRPayment_Commands' ) ) {
 
 	/**
 	 * Class WC_VRPayment_Commands.
-	 * This class contains custom commands for VR Payment.
+	 * This class contains custom commands for vrpayment.
 	 *
 	 * @class WC_VRPayment_Commands
 	 */
@@ -54,7 +54,7 @@ if ( class_exists( 'WP_CLI' ) && ! class_exists( 'WC_VRPayment_Commands' ) ) {
 		}
 
 		/**
-		 * Initialize VR Payment settings.
+		 * Initialize vrpayment settings.
 		 * It doesn't reset settings to default, it sets default settings if they haven't been initialized yet.
 		 *
 		 * ## EXAMPLE
@@ -81,7 +81,7 @@ if ( class_exists( 'WP_CLI' ) && ! class_exists( 'WC_VRPayment_Commands' ) ) {
 		}
 
 		/**
-		 * Create webhook URL and webhook listeners in the portal for VR Payment.
+		 * Create webhook URL and webhook listeners in the portal for vrpayment.
 		 *
 		 * ## EXAMPLE
 		 *
@@ -102,7 +102,7 @@ if ( class_exists( 'WP_CLI' ) && ! class_exists( 'WC_VRPayment_Commands' ) ) {
 		}
 
 		/**
-		 * Synchronizes payment methods in the VR Payment from the portal.
+		 * Synchronizes payment methods in the vrpayment from the portal.
 		 *
 		 * ## EXAMPLE
 		 *

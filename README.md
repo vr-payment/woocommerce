@@ -1,9 +1,9 @@
 
 
-# VR Payment
-This repository contains the VR Payment plugin that enables WooCommerce to process payments with [VR Payment](https://www.vr-payment.de).
+# vrpayment
+This repository contains the vrpayment plugin that enables WooCommerce to process payments with [vrpayment](https://www.vr-payment.de).
 
-##### To use this extension, a [VR Payment](https://gateway.vr-payment.de/user/login)  account is required.
+##### To use this extension, a [vrpayment](https://gateway.vr-payment.de/user/login)  account is required.
 
 ## Requirements
 
@@ -14,11 +14,11 @@ This repository contains the VR Payment plugin that enables WooCommerce to proce
 
 ## Documentation
 
-* [Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.11/docs/en/documentation.html)
+* [Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.12/docs/en/documentation.html)
 
 ## Support
 
-Support queries can be issued on the [VR Payment support site](https://www.vr-payment.de/hotline).
+Support queries can be issued on the [vrpayment support site](https://www.vr-payment.de/hotline).
 
 ## Supported versions
 
@@ -31,12 +31,12 @@ ____________________________________________________________________________
 
 ## License
 
-Please see the [license file](https://github.com/vr-payment/woocommerce/blob/3.4.11/LICENSE) for more information.
+Please see the [license file](https://github.com/vr-payment/woocommerce/blob/3.4.12/LICENSE) for more information.
 
 ## Privacy Policy
 
-Please see the [VR Payment privacy policies site](https://en.vrpayment.com/legal/privacy-policy) for more information.
+Please see the [vrpayment privacy policies site](https://en.wallee.com/legal/privacy-policy) for more information.
 
 ## Terms of Use
 
-Please see the [VR Payment terms of use site](https://en.vrpayment.com/legal/agb) for more information.
+Please see the [vrpayment terms of use site](https://en.wallee.com/legal/agb) for more information.

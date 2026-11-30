@@ -19,6 +19,6 @@ defined( 'ABSPATH' ) || exit;
 ?>
 <div class="error notice notice-error">
 	<p>
-		<?php esc_html_e( 'VR Payment Subscription plugin has been deactivated because subscriptions are now handled directly by the VR Payment plugin. You can safely remove the old plugin', 'woo-vrpayment' ); ?>
+		<?php esc_html_e( 'vrpayment Subscription plugin has been deactivated because subscriptions are now handled directly by the vrpayment plugin. You can safely remove the old plugin', 'woo-vrpayment' ); ?>
 	</p>
 </div>

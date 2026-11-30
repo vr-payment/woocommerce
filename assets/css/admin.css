@@ -14,13 +14,13 @@
  */
 /* Icons for status */
 @font-face {
-	font-family: 'woocommerce-vrpayment';
-	src: url('../font/woocommerce-vrpayment.eot?8310684');
-	src: url('../font/woocommerce-vrpayment.eot?8310684#iefix') format('embedded-opentype'),
-		url('../font/woocommerce-vrpayment.woff2?8310684') format('woff2'),
-		url('../font/woocommerce-vrpayment.woff?8310684') format('woff'),
-		url('../font/woocommerce-vrpayment.ttf?8310684') format('truetype'),
-		url('../font/woocommerce-vrpayment.svg?8310684#woocommerce-vrpayment') format('svg');
+	font-family: 'woocommerce-wallee';
+	src: url('../font/woocommerce-wallee.eot?8310684');
+	src: url('../font/woocommerce-wallee.eot?8310684#iefix') format('embedded-opentype'),
+		url('../font/woocommerce-wallee.woff2?8310684') format('woff2'),
+		url('../font/woocommerce-wallee.woff?8310684') format('woff'),
+		url('../font/woocommerce-wallee.ttf?8310684') format('truetype'),
+		url('../font/woocommerce-wallee.svg?8310684#woocommerce-wallee') format('svg');
 	font-weight: normal;
 	font-style: normal;
 }
@@ -28,7 +28,7 @@
 /* Status Icons */
 .widefat .column-order_status mark.vrpaym-redirected::after, .widefat .column-order_status mark.vrpaym-waiting::after,
 	.widefat .column-order_status mark.vrpaym-manual::after {
-	font-family: woocommerce-vrpayment;
+	font-family: woocommerce-wallee;
 	speak: none;
 	font-weight: 400;
 	text-transform: none;
@@ -97,8 +97,8 @@
 	width: 2em
 }
 
-.order_actions .vrpayment-button-download-invoice::after, .widefat .wc_actions .vrpayment-action-button.vrpayment-button-download-invoice::after {
-	font-family: woocommerce-vrpayment;
+.order_actions .vrpayment-button-download-invoice::after, .widefat .wc_actions .vrpayment-action-button.wallee-button-download-invoice::after {
+	font-family: woocommerce-wallee;
 	speak: none;
 	font-weight: 400;
 	text-transform: none;
@@ -115,8 +115,8 @@
 	margin: 0px;
 }
 
-.order_actions .vrpayment-button-download-packingslip::after, .widefat .wc_actions .vrpayment-action-button.vrpayment-button-download-packingslip::after  {
-	font-family: woocommerce-vrpayment;
+.order_actions .vrpayment-button-download-packingslip::after, .widefat .wc_actions .vrpayment-action-button.wallee-button-download-packingslip::after  {
+	font-family: woocommerce-wallee;
 	speak: none;
 	font-weight: 400;
 	text-transform: none;
