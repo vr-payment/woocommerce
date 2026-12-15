@@ -2,8 +2,8 @@
 Contributors: VR Payment GmbH
 Tags: payment, vrpayment, e-commerce, invoice, psp
 Requires at least: 6.0
-Tested up to: 7.1
-Stable tag: 3.4.12
+Tested up to: 7.1.2
+Stable tag: 3.4.13
 License: Apache-2.0
 License URI: http://www.apache.org/licenses/LICENSE-2.0
 
@@ -21,7 +21,7 @@ To use this extension, a vrpayment account is required. Sign up on [vrpayment](h
 == Documentation ==
 
 Additional documentation for this plugin is available:
-[here](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.12/docs/en/documentation.html).
+[here](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.13/docs/en/documentation.html).
 
 == Support ==
 Our technical support is available 24/7 at gateway@vr-payment.de or by phone at +49 (0)721 1209-66004.
@@ -93,9 +93,8 @@ For a complete list of payment methods, please refer to the VR-Payment Gateway u
 
 == Changelog ==
 
-= 3.4.12 - Novemebr 30th 2026 =
-- [Feature] Added GDPR mode which anonomizes transactions in the portal until payment is attempted
-- [BugFix] Fixed error when address format is not in the expected data standard
+= 3.4.13 - December 15th 2026 =
+- [BugFix] Prevent silent migration failures
 - [Tested Against] PHP 8.4.27
 - [Tested Against] Wordpress 7.1.5
 - [Tested Against] Woocommerce 11.3.1

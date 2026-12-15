@@ -14,7 +14,7 @@ This repository contains the vrpayment plugin that enables WooCommerce to proces
 
 ## Documentation
 
-* [Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.12/docs/en/documentation.html)
+* [Documentation](https://docs.plugin-documentation.vr-payment.de/vr-payment/woocommerce/3.4.13/docs/en/documentation.html)
 
 ## Support
 
@@ -31,7 +31,7 @@ ____________________________________________________________________________
 
 ## License
 
-Please see the [license file](https://github.com/vr-payment/woocommerce/blob/3.4.12/LICENSE) for more information.
+Please see the [license file](https://github.com/vr-payment/woocommerce/blob/3.4.13/LICENSE) for more information.
 
 ## Privacy Policy
 
